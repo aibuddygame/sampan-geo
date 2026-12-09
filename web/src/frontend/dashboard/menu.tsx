@@ -5,12 +5,11 @@ import {
   Quote,
   Users,
   MessageSquareHeart,
-  TrendingUp,
-  FileSearch,
   TerminalSquare,
   LayoutDashboard,
   ChevronRight,
   Play,
+  Globe,
 } from "lucide-react";
 
 const SCAN_ENDPOINT = "http://localhost:30200/api/scans";
@@ -54,17 +53,10 @@ export const NAV_ITEMS: DashboardItem[] = [
     group: "kpis",
   },
   {
-    id: "impact",
-    label: "Traffic & Conversions",
-    shortDesc: "AI referrals & lift",
-    icon: TrendingUp,
-    group: "kpis",
-  },
-  {
-    id: "readiness",
-    label: "Content & Technical",
-    shortDesc: "Freshness & crawlers",
-    icon: FileSearch,
+    id: "trace",
+    label: "Agent Activity",
+    shortDesc: "Web searches & sites visited per prompt",
+    icon: Globe,
     group: "kpis",
   },
   {

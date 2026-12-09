@@ -16,13 +16,13 @@ export interface SentimentJudgment {
 export interface AccuracyJudgment {
   status: AccuracyStatus;
   explanation: string; // LLM judge reasoning against BrandFactBaseline
-  discrepancies?: string[]; // Specific claims/facts that conflicted
+  discrepancies: string[]; // Specific claims/facts that conflicted
 }
 
 export interface CompetitorItem {
-  competitorId?: string; // Present when matched to a configured CompetitorTarget
   name: string;
-  domain?: string;
+  competitor_id?: string | null; // Present when matched to a configured CompetitorTarget
+  domain?: string | null;
 }
 
 export interface PromptEngineOutcome {
@@ -31,14 +31,14 @@ export interface PromptEngineOutcome {
   engine: AiEngineId;
   prompt_id: string;
   query: string;
-  topic?: PromptTopic;
   mentioned: boolean; // Target brand or alias mentioned in response
   cited: boolean; // Target domain cited in response/sources
-  citedUrls: string[];
-  rankPosition?: number | null;
-  rawExcerpt: string;
+  raw_excerpt: string;
   accuracy: AccuracyJudgment;
   sentiment: SentimentJudgment;
+  topic?: PromptTopic | null;
+  cited_urls: string[];
+  rank_position?: number | null;
   competitors: CompetitorItem[];
 }
 

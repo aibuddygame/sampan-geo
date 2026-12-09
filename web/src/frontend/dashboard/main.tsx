@@ -4,19 +4,25 @@ import { ReactNode, useState } from "react";
 import { DashboardPage } from "@/src/interface/page";
 import DashboardMenu from "./menu";
 import SiteConfigPage from "./setup/main";
+import { useStats } from "@/src/hook/stats";
+import VisibilityPage from "./kpi/visibility/visibility";
+import ShareOfVoicePage from "./kpi/sov/sov";
+import SentimentPage from "./kpi/sentiment/sentiment";
+import PromptGovernancePage from "./kpi/prompt/prompt";
+import AgentActivityPage from "./kpi/agent/agent";
 
 const Dashboard: React.FC<{ version: string }> = function ({ version }) {
   const [page, setPage] = useState<DashboardPage>("setup");
+  const stats = useStats();
 
   const Components: Record<DashboardPage, ReactNode> = {
     setup: <SiteConfigPage />,
     overview: undefined,
-    visibility: undefined,
-    "share-of-voice": undefined,
-    sentiment: undefined,
-    impact: undefined,
-    readiness: undefined,
-    governance: undefined,
+    visibility: <VisibilityPage {...stats} />,
+    "share-of-voice": <ShareOfVoicePage {...stats} />,
+    sentiment: <SentimentPage {...stats} />,
+    trace: <AgentActivityPage {...stats} />,
+    governance: <PromptGovernancePage {...stats} />,
   };
 
   return (

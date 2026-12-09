@@ -6,8 +6,7 @@ export type DashboardPage =
   | "visibility"
   | "share-of-voice"
   | "sentiment"
-  | "impact"
-  | "readiness"
+  | "trace"
   | "governance";
 
 export interface DashboardItem {
