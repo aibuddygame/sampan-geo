@@ -18,7 +18,14 @@ import {
   FileText,
 } from "lucide-react";
 
-const SCAN_ENDPOINT = "http://localhost:30200/api/scans";
+const SCAN_ENDPOINT = "/api/scans";
+
+function handleRunScan() {
+  fetch(SCAN_ENDPOINT, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+  });
+}
 
 export const NAV_ITEMS: DashboardItem[] = [
   {
@@ -98,13 +105,6 @@ export const NAV_ITEMS: DashboardItem[] = [
 const setupItems = NAV_ITEMS.filter((item) => item.group === "setup");
 const kpiItems = NAV_ITEMS.filter((item) => item.group === "kpis");
 const toolItems = NAV_ITEMS.filter((item) => item.group === "tools");
-
-function handleRunScan() {
-  fetch(SCAN_ENDPOINT, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-  });
-}
 
 const DashboardMenu: React.FC<{
   page: DashboardPage;
