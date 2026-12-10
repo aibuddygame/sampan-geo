@@ -7,7 +7,11 @@ export type DashboardPage =
   | "share-of-voice"
   | "sentiment"
   | "trace"
-  | "governance";
+  | "governance"
+  // tools
+  | "keyword"
+  | "agent"
+  | "content";
 
 export interface DashboardItem {
   id: DashboardPage;
@@ -15,5 +19,5 @@ export interface DashboardItem {
   shortDesc: string;
   icon: React.ComponentType<{ className?: string }>;
   badge?: string;
-  group: "setup" | "kpis";
+  group: "setup" | "kpis" | "tools";
 }

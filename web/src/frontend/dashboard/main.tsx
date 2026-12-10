@@ -10,6 +10,10 @@ import ShareOfVoicePage from "./kpi/sov/sov";
 import SentimentPage from "./kpi/sentiment/sentiment";
 import PromptGovernancePage from "./kpi/prompt/prompt";
 import AgentActivityPage from "./kpi/agent/agent";
+import OverviewPage from "./kpi/overview/overview";
+import KeywordAnalysisPage from "./tool/keyword/keyword";
+import AgentAnalysisPage from "./tool/agent/agent";
+import ContentAnalysisPage from "./tool/content/content";
 
 const Dashboard: React.FC<{ version: string }> = function ({ version }) {
   const [page, setPage] = useState<DashboardPage>("setup");
@@ -17,12 +21,15 @@ const Dashboard: React.FC<{ version: string }> = function ({ version }) {
 
   const Components: Record<DashboardPage, ReactNode> = {
     setup: <SiteConfigPage />,
-    overview: undefined,
+    overview: <OverviewPage {...stats} />,
     visibility: <VisibilityPage {...stats} />,
     "share-of-voice": <ShareOfVoicePage {...stats} />,
     sentiment: <SentimentPage {...stats} />,
     trace: <AgentActivityPage {...stats} />,
     governance: <PromptGovernancePage {...stats} />,
+    keyword: <KeywordAnalysisPage {...stats} />,
+    agent: <AgentAnalysisPage {...stats} />,
+    content: <ContentAnalysisPage {...stats} />,
   };
 
   return (
