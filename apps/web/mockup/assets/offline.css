@@ -1,0 +1,9 @@
+
+.offline-notice{padding:7px 16px;background:var(--soft);color:var(--ink);text-align:center;font-size:12px}
+@media(max-width:950px){
+  .offline-preview .header-inner{flex-wrap:wrap;gap:6px;padding-block:10px}
+  .offline-preview .primary-nav{display:flex;position:static;order:3;width:100%;flex-wrap:wrap;
+    gap:4px 12px;padding:0;border:0;box-shadow:none}
+  .offline-preview .primary-nav a{padding:5px 0}
+  .offline-preview .mobile-menu{display:none}
+}

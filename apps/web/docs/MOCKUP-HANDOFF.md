@@ -1,8 +1,8 @@
 # SAMPAN.ai website mockup handoff
 
-**Review baseline:** 17 December 2026, W-S27. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
+**Review baseline:** 21 December 2026, W-S28. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
 
-This handoff records the current bilingual **local mockup** and the next content tasks. The existing GitHub website mockup branch and its downloadable archive predate W-S27. Review the latest four-solution ZIP supplied with the handoff. The linked starter documents preserve the earlier six-solution design history.
+The [HTML mockup directory](../mockup/README.md) and [downloadable ZIP](../SAMPAN-Website-Mockup.zip?raw=true) contain the current bilingual review. The shared header and footer appear on each page. The four service links lead to first-party pages, and the AnswerTrace and Ambassador pages link onward to their respective demo subdomains. GitHub's Next.js source on the base branch represents an earlier revision. The linked starter documents preserve the earlier six-solution design history.
 
 ## Current site structure
 
