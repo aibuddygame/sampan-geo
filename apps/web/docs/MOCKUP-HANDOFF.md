@@ -1,8 +1,8 @@
 # SAMPAN.ai website mockup handoff
 
-**Review baseline:** 21 December 2026, W-S28. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
+**Review baseline:** 21 December 2026, W-S29. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
 
-The [HTML mockup directory](../mockup/README.md) and [downloadable ZIP](../SAMPAN-Website-Mockup.zip?raw=true) contain the current bilingual review. The shared header and footer appear on each page. The four service links lead to first-party pages, and the AnswerTrace and Ambassador pages link onward to their respective demo subdomains. GitHub's Next.js source on the base branch represents an earlier revision. The linked starter documents preserve the earlier six-solution design history.
+The [HTML mockup directory](../mockup/README.md) and [downloadable ZIP](../SAMPAN-Website-Mockup.zip?raw=true) contain the current review. The shared header and footer appear on each page. The AnswerTrace and Ambassador pages use the body designs of their respective live products, with navigation to the live tools. The body examples use the English content displayed by the live products with either language of the SAMPAN.ai shell. GitHub's Next.js source on the base branch represents an earlier revision.
 
 ## Current site structure
 
@@ -22,8 +22,8 @@ Use the same order in English and Traditional Chinese. The local review opens in
 
 | Order | Solution | English | Traditional Chinese | Current local mockup |
 | --- | --- | --- | --- | --- |
-| 1 | Corporate AI Ambassador | `/ambassador` | `/zh-hant/ambassador` | Branded avatar, illustrative enquiry and handover, example media and separate text demo |
-| 2 | SEO / GEO / AEO | `/seo-geo` | `/zh-hant/seo-geo` | AnswerTrace audit workflow, saved dashboard example and 21-metric breakdown |
+| 1 | Corporate AI Ambassador | `/ambassador` | `/zh-hant/ambassador` | Digital Human body with portrait, voice and synthesis steps, prerecorded English and Cantonese examples, and a live demo link |
+| 2 | SEO / GEO / AEO | `/seo-geo` | `/zh-hant/seo-geo` | AnswerTrace body with the research walkthrough, SEO and GEO / AEO pillars, and a link to the live tools |
 | 3 | AI Video & Content Automation | `/video-studio` | `/zh-hant/video-studio` | Storyboard prototype and examples for Mplifier Content Lens and Story Desk |
 | 4 | Enterprise AI Transformation | `/ai-agent-onboarding` | `/zh-hant/ai-agent-onboarding` | Service overview with workflow scoping, human approval and a purchase-approval simulation |
 
