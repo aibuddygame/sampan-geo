@@ -2,9 +2,11 @@
 
 Local bilingual mockup of the Corporate AI Ambassador and Enterprise AI Knowledge Hub. The site is an independent Next.js App Router, React and Tailwind CSS application alongside the repository’s SEO/GEO applications.
 
-## Download the offline mockup
+## Current four-solution HTML mockup
 
-Download [SAMPAN-Website-Mockup.zip](SAMPAN-Website-Mockup.zip?raw=true) and extract the entire folder. Open `index.html` for Traditional Chinese or `en.html` for English. Keep the HTML files and `assets/` together. For the interactive demo, admin and video workflows, run the local app below.
+Open the [HTML file map](mockup/README.md) for the latest bilingual homepage, service pages and supporting pages. Download [SAMPAN-Website-Mockup.zip](SAMPAN-Website-Mockup.zip?raw=true), extract the entire folder and open `index.html` for English or `zh-hant.html` for Traditional Chinese. Keep the HTML and `assets/` together.
+
+The React build instructions and route table below describe the earlier source revision on this branch. The [mockup handoff](docs/MOCKUP-HANDOFF.md) records the current four-solution review and route map.
 
 ## Run the interactive mockup locally
 
