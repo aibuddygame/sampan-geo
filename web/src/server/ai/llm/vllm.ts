@@ -4,7 +4,7 @@ import { LlmJsonCaller } from "./router";
  * Ready-to-use adapter for vLLM (OpenAI-compatible /v1/chat/completions endpoint)
  */
 export const callVllmJson: LlmJsonCaller = async (systemPrompt, userPrompt) => {
-  const baseUrl = process.env.VLLM_BASE_URL || "http://localhost:33366/v1";
+  const baseUrl = process.env.VLLM_BASE_URL || "https://aillm.sampan.ai/v1";
   const model = "cyankiwi/Qwen3.5-9B-AWQ-4bit";
 
   const response = await fetch(`${baseUrl}/chat/completions`, {
