@@ -2,7 +2,7 @@
 
 **Review baseline:** 21 December 2026, W-S30. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
 
-The [service page preview and integration guide](../mockup/README.md) contains the current AnswerTrace and Branded AI Ambassador layout review. For the full-site HTML export and offline ZIP referenced below, use the [PR #4 merge snapshot](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web). This document records the full-site review from that snapshot.
+The [service page preview and integration guide](../mockup/README.md) contains the current AnswerTrace and Corporate AI Ambassador layout review. For the full-site HTML export and offline ZIP referenced below, use the [PR #4 merge snapshot](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web). This document records the full-site review from that snapshot.
 
 ## Current site structure
 

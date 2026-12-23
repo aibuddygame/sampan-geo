@@ -4,7 +4,7 @@ Local bilingual mockup of the Corporate AI Ambassador and Enterprise AI Knowledg
 
 ## Current service page review
 
-Open the [service page preview and integration guide](mockup/README.md) for AnswerTrace and Branded AI Ambassador. The previews use the live homepage header, four-solution navigation and compact footer. Earlier full-site exports are available in the [PR #4 snapshot](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web).
+Open the [service page preview and integration guide](mockup/README.md) for AnswerTrace and Corporate AI Ambassador. The previews use the live homepage header, four-solution navigation and compact footer. Earlier full-site exports are available in the [PR #4 snapshot](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web).
 
 The React build instructions and route table below describe the earlier prototype source on this branch. See the [mockup handoff](docs/MOCKUP-HANDOFF.md) for the four-solution route map.
 
