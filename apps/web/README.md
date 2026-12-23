@@ -2,11 +2,11 @@
 
 Local bilingual mockup of the Corporate AI Ambassador and Enterprise AI Knowledge Hub. The site is an independent Next.js App Router, React and Tailwind CSS application alongside the repository’s SEO/GEO applications.
 
-## Current four-solution HTML mockup
+## Current service page review
 
-Open the [HTML file map](mockup/README.md) for the latest bilingual homepage, service pages and supporting pages. Download [SAMPAN-Website-Mockup.zip](SAMPAN-Website-Mockup.zip?raw=true), extract the entire folder and open `index.html` for English or `zh-hant.html` for Traditional Chinese. Keep the HTML and `assets/` together.
+Open the [service page preview and integration guide](mockup/README.md) for AnswerTrace and Corporate AI Ambassador. The previews use the live homepage header, four-solution navigation and compact footer. Earlier full-site exports are available in the [PR #4 snapshot](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web).
 
-The React build instructions and route table below describe the earlier source revision on this branch. The [mockup handoff](docs/MOCKUP-HANDOFF.md) records the current four-solution review and route map.
+The React build instructions and route table below describe the earlier prototype source on this branch. See the [mockup handoff](docs/MOCKUP-HANDOFF.md) for the four-solution route map.
 
 ## Run the interactive mockup locally
 

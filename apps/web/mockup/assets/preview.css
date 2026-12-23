@@ -1,0 +1,14 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #fffdfb; color: #081a32; font: 400 16px/1.5 system-ui, sans-serif; }
+.live-product :is(h1, h2, h3, h4, p, blockquote, ul) { margin: 0; }
+.live-product ul { padding-inline-start: 17px; }
+.live-product fieldset { margin: 0; }
+.live-product .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.live-product img { display: block; max-width: 100%; height: auto; }
+.live-product a { text-decoration: none; }
+.live-product button { font: inherit; cursor: pointer; }
+.preview-skip { position: absolute; z-index: 10; inset: 8px auto auto 8px; padding: 8px; background: #fff; color: #081a32; }
+.preview-skip:not(:focus) { clip-path: inset(50%); }
+.preview-index { min-height: 50vh; max-width: 740px; margin-inline: auto; padding: 36px 24px; }
+.preview-index a { color: #780e36; }
+.preview-index li { margin-block: 12px; }
