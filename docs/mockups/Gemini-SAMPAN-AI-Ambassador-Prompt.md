@@ -1,0 +1,35 @@
+# Gemini prompt | Implement the dedicated Corporate AI Ambassador landing page
+
+Copy the block below into Gemini with access to the project's working checkout or with the deployment source and referenced HTML attached.
+
+```text
+You are implementing a reviewable frontend patch for the team that owns sampan.ai. Build the dedicated Corporate AI Ambassador landing page from the latest SAMPAN mockup. Work in the existing production codebase and follow its AGENTS.md and component conventions. Deliver code for review and staging. Keep production deployment and DNS outside this task.
+
+Inputs
+1. Use docs/mockups/SAMPAN-Corporate-AI-Ambassador-Mockup.html as the source for exact latest layout, bilingual copy, section order, prices and visual states.
+2. Read docs/mockups/SAMPAN-AI-AMBASSADOR-LIVE-COMPARISON.md for live evidence, changes and integration notes.
+3. Use this GEO V5 file as the reference for the shared main header, mobile navigation and colour treatment:
+   https://github.com/aibuddygame/sampan-geo/blob/b89ab8a7ea6e476cc0f8bd912a0c9b6c48d67a4a/docs/mockups/SAMPAN-GEO-V5.html
+4. The live homepage is https://www.sampan.ai/. The intended Ambassador service is https://ambassador.sampan.ai/. During reference review, the latter returned 502. Confirm the actual repository, revision and route from deployment config or the team before touching runtime code. If the checkout lacks the deployed route, identify the missing source precisely and finish any independent component work and tests that the supplied checkout supports. Treat the earlier service capture below as historical evidence:
+   https://github.com/aibuddygame/sampan-geo/blob/96b3f51c3c2e93b9082e444683c4a6b4d65c7535/apps/web/mockup/ambassador.html
+
+Implementation
+- Inspect the existing routing, layout, localization, enquiry handler and demo entry before editing. Identify the actual files you will change. The standalone HTML is a rendering reference. Implement with the production host's existing component and locale structure. Reuse the shared navigation, footer, icons and design tokens where available.
+- Match the GEO V5 header layout. Use the SAMPAN.ai logo, then Corporate AI Ambassador, SEO / GEO / AEO, Video Studio, AI Transformation and All Solutions in that order, with Book a demo and the language switch. Mark Corporate AI Ambassador active on this route. Use the same service destinations already supported by the production shared component. Confirm the actual section anchors if mapping the preview links. Match the GEO-style mobile dialog menu, including its page shortcuts, keyboard close and focus return.
+- Add the sticky secondary bar labelled AI AMBASSADOR in English and AI 大使 in Traditional Chinese. Tabs are Home, Demo, Pricing and FAQ. Each tab must work as a deep link and show its selected state. Use GEO V5's white main header, navy product nav and hero, gold hero accents, light content surfaces, and compact footer. Use the approved SAMPAN.ai and VX Real assets.
+- Default to English on a fresh visit. Keep Traditional Chinese as an alternate and preserve the section when changing language. Follow the production locale mechanism. Translate page title, controls, accessible names, demo responses, cards, FAQ and enquiry copy. English H1: “Give your website an AI ambassador.” Traditional Chinese H1: “為您的網站配備 AI 大使”. Keep the hero language-neutral. Mention supported languages only where the product evidence and plan scope support them.
+- Build the page in this order: hero, six capability cards, Sophie demo, pricing, FAQ, Book a demo, footer. Keep the hero's Corporate AI Ambassador label, homepage service proposition, approved knowledge and staff handover, starting price, Sophie portrait, and Try the demo / View plans actions. Use the six capability areas and wording in the mockup: knowledge, homepage service, staff handover, content production, live video and enterprise workflows.
+- Keep the Sophie examples explicitly scripted. Match the training, language and staff-follow-up prompt states and their source or handover labels. Preserve the existing live avatar, portrait/audio/synthesis workspace and English/Cantonese samples. Resolve the demo link against the real route so it opens the original experience and cannot loop back to the new landing page. Keep existing permission and contact flows. Use existing production enquiry routing, with the mockup email links treated as examples of interaction.
+- Render four consistently styled plan cards in one grid with responsive two-column and stacked layouts. Each has a plan, price or quote, short value proposition, expandable usage or solution scope and CTA. Keep customer copy simple and leave out lip-sync terminology.
+  1. Corporate AI Ambassador, HK$499/month. Library avatar on one website's homepage, basic approved knowledge, text/voice service and handover. Up to 30 approved Q&As, 250 answered turns and 30 audio minutes per month.
+  2. Avatar Content Studio, HK$1,299/month. Reuse the same avatar for AI videos, reels and branded posts. Up to 60 approved Q&As, 500 turns, 60 audio minutes and 10 rendered video minutes per month.
+  3. Live Streaming, HK$2,499/month. Custom interactive avatar with an advanced company database and real-time Cantonese/English video. Up to 100 approved Q&As, 1,000 non-live turns, 120 non-live audio minutes, 10 rendered video minutes and 150 live session minutes per month, one live session at a time.
+  4. Enterprise, Custom quote / Contact us. Corporate AI Ambassadors connected to AI agents and business systems. Agree on workflow, usage, integrations, deployment and support per client.
+- Keep pricing and service allowances marked as proposed pilot terms in review. Changes to commercial terms, billing, avatar runtime, knowledge storage, CRM, automation, security policies and data handling require their own implementation scope. Keep unverified language or integration capabilities conditional. Keep consent and the approved content/governance copy.
+- Match the five FAQ topics and compact footer. Verify Use cases, Security & governance, Contact and Powered by VX Real links. Leave the existing homepage solution overview, AEO application, live APIs, analytics/consent setup and other service pages intact.
+
+Acceptance and output
+- Verify desktop and narrow viewport layout (for example 1440, 768 and 390 px), no horizontal overflow, working sticky subnav and hashes, keyboard operation with focus restored from the menu, correct aria-current, readable contrast and working assets.
+- Verify default English on a clean visit, Traditional Chinese toggle, active section through a language change, all HKD cards and details, the Enterprise enquiry and the three Sophie demo states. Test the real demo and enquiry with authorized staging fixtures and retain current telemetry and consent behaviour.
+- Run the repo's relevant lint, build and tests. In your handoff list the files changed, the exact tests and results, which behavior was already live, and what product or production details remain unverified. Provide a local or staging review URL and a small reversible diff for team review.
+```
