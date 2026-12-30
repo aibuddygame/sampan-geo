@@ -1,18 +1,17 @@
-# SAMPAN.ai HTML mockups
+# Latest SAMPAN.ai static website preview
 
-This bilingual set uses the same SAMPAN.ai header, four-service navigation, language switch, Book a demo action and footer across the home, service and supporting pages.
+Download [SAMPAN-Website-Mockup.zip](../SAMPAN-Website-Mockup.zip?raw=true), extract the entire archive and open `index.html` in a browser. Keep the HTML and `assets/` together. For a localhost preview from the repository, run `python3 -m http.server 38518 --bind 127.0.0.1 --directory apps/web/mockup` and open [the homepage](http://127.0.0.1:38518/).
 
-Download [the complete ZIP](https://github.com/aibuddygame/sampan-geo/blob/codex/four-solution-mockup-handoff/apps/web/SAMPAN-Website-Mockup.zip), extract it and open the English or Traditional Chinese homepage. Keep the assets directory next to the HTML. GitHub's file view shows the HTML source.
+| Page | English | Traditional Chinese |
+| --- | --- | --- |
+| Homepage | [en.html](en.html) | [zh-hant.html](zh-hant.html) |
+| Corporate AI Ambassador | [en-ambassador.html](en-ambassador.html) | [zh-hant-ambassador.html](zh-hant-ambassador.html) |
+| SEO / GEO / AEO | [en-seo-geo.html](en-seo-geo.html) | [zh-hant-seo-geo.html](zh-hant-seo-geo.html) |
+| AI Agent Connect | [en-merchant-mcp.html](en-merchant-mcp.html) | [zh-hant-merchant-mcp.html](zh-hant-merchant-mcp.html) |
+| Enterprise AI Transformation | [en-ai-agent-onboarding.html](en-ai-agent-onboarding.html) | [zh-hant-ai-agent-onboarding.html](zh-hant-ai-agent-onboarding.html) |
+| All Solutions | [en-solutions.html](en-solutions.html) | [zh-hant-solutions.html](zh-hant-solutions.html) |
+| Contact | [en-contact.html](en-contact.html) | [zh-hant-contact.html](zh-hant-contact.html) |
 
-| Page | English HTML | Traditional Chinese HTML | Intended live route |
-| --- | --- | --- | --- |
-| Homepage | [index.html](index.html) | [zh-hant.html](zh-hant.html) | `/` |
-| Corporate AI Ambassador | [en-ambassador.html](en-ambassador.html) | [zh-hant-ambassador.html](zh-hant-ambassador.html) | `/ambassador` |
-| AnswerTrace SEO / GEO / AEO | [en-seo-geo.html](en-seo-geo.html) | [zh-hant-seo-geo.html](zh-hant-seo-geo.html) | `/seo-geo` |
-| AI Video Studio | [en-video-studio.html](en-video-studio.html) | [zh-hant-video-studio.html](zh-hant-video-studio.html) | `/video-studio` |
-| Enterprise AI Transformation | [en-ai-agent-onboarding.html](en-ai-agent-onboarding.html) | [zh-hant-ai-agent-onboarding.html](zh-hant-ai-agent-onboarding.html) | `/ai-agent-onboarding` |
-| Supporting pages | HTML files in this folder | Files prefixed `zh-hant-` | Same page slugs |
+English is the default for this offline review. The AI Agent Connect example URL is illustrative. The single HK$799/month pilot covers one location and links to the merchant's booking or checkout. Direct transactions require a separate approved API integration.
 
-Traditional Chinese service and supporting routes add the `/zh-hant` prefix. The homepage cards and navbar lead to the first-party service pages. The AnswerTrace and Ambassador pages use their live product body designs inside the shared SAMPAN.ai shell. The product page bodies use the English copy shown by the live products in both language routes. The preview links onward to the actual tools, and the Ambassador audio and video examples play from the product site.
-
-The HTML uses relative links and shared CSS. Navigation, language switching, FAQ disclosures, and the product walkthrough steps work offline. The contact links open an email draft. The product demos require internet access, and the mockup disables app-only prototype controls. For implementation and review context, see [the mockup handoff](https://github.com/aibuddygame/sampan-geo/blob/codex/four-solution-mockup-handoff/apps/web/docs/MOCKUP-HANDOFF.md). This export is a design and routing reference for the live implementation.
+[Detailed change list](../docs/MOCKUP-HANDOFF.md) · [Gemini production prompt](../docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)

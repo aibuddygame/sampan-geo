@@ -148,3 +148,7 @@ Export the bilingual offline review from the same production build as the local 
 ## W-D04 — Corporate AI Ambassador naming · 27 November 2026
 
 Use “Corporate AI Ambassador” and “企業 AI 大使” across the mockup. Lead with a single owner-approved homepage paragraph that ties the avatar to the six business capabilities. Keep the six-solution order and existing simulation labels.
+
+## 30 December 2026 — AI Agent Connect public website positioning
+
+Use AI Agent Connect as the third standalone website service in place of Video Studio. Keep Avatar Content Studio within Corporate AI Ambassador. The marketing mockup uses an English default with Traditional Chinese support and shows a single HK$799/month pilot for one location. API-backed merchant transactions are scoped separately. [Website handoff](../apps/web/docs/MOCKUP-HANDOFF.md)

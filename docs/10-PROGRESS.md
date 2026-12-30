@@ -388,3 +388,7 @@ Prepared the local mockup for the GitHub website branch from the existing websit
 ## 27 November 2026 — W-S08 downloadable GitHub preview
 
 Packaged the reviewed website build in `apps/web/SAMPAN-Website-Mockup.zip` and added README instructions. Verified both language entry pages, all localized snapshots, bundled assets, and archive integrity.
+
+## 30 December 2026 — AI Agent Connect mockup and implementation handoff
+
+Published the latest static review on a GitHub review branch, including the four-service homepage, AI Agent Connect pages, shared typography, detailed changes and Gemini implementation prompt. Local checks covered links, assets, language, price consistency and archive integrity. The production frontend and merchant integrations are pending. [Website handoff](../apps/web/docs/MOCKUP-HANDOFF.md)

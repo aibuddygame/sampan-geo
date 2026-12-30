@@ -1,12 +1,15 @@
 # SAMPAN.ai enterprise website
 
-Local bilingual mockup of the Corporate AI Ambassador and Enterprise AI Knowledge Hub. The site is an independent Next.js App Router, React and Tailwind CSS application alongside the repository’s SEO/GEO applications.
+The corporate website workstream sits alongside the repository’s separate SEO/GEO application.
 
-## Current four-solution HTML mockup
+## Current four-service website mockup
 
-Open the [HTML file map](mockup/README.md) for the latest bilingual homepage, service pages and supporting pages. Download [SAMPAN-Website-Mockup.zip](SAMPAN-Website-Mockup.zip?raw=true), extract the entire folder and open `index.html` for English or `zh-hant.html` for Traditional Chinese. Keep the HTML and `assets/` together.
+AI Agent Connect replaces Video Studio in the four-service catalogue. Open the [HTML preview file map](mockup/README.md) or download the [complete offline ZIP](SAMPAN-Website-Mockup.zip?raw=true). Extract the ZIP and open `index.html` for English or `zh-hant.html` for Traditional Chinese. Keep the HTML and assets together.
 
-The React build instructions and route table below describe the earlier source revision on this branch. The [mockup handoff](docs/MOCKUP-HANDOFF.md) records the current four-solution review and route map.
+- [Detailed handoff and change list](docs/MOCKUP-HANDOFF.md)
+- [Gemini implementation prompt for the production team](docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
+
+The following React instructions, exporter and route table describe the earlier interactive source retained on this branch. Use the linked static files as the current design and copy reference.
 
 ## Run the interactive mockup locally
 

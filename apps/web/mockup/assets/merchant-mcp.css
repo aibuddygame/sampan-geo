@@ -1,0 +1,65 @@
+.mcp-hero {
+  background: radial-gradient(ellipse 52% 92% at 77% 53%, #205170 0%, #0f3655 48%, transparent 96%), linear-gradient(125deg, #081a32, #0c2945);
+  color: #fffdfb;
+  padding-block: clamp(50px, 7vw, 106px);
+}
+.mcp-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 6vw, 80px);
+}
+.mcp-hero h1 { font-size: clamp(36px, 5.2vw, 68px); line-height: 1.03; letter-spacing: -.05em; max-width: 14ch; }
+.mcp-hero h1, .mcp-hero p, .mcp-hero .eyebrow { margin: 0 0 17px; }
+.mcp-hero .eyebrow, .mcp-hero h1 span { color: #f8ca53; }
+.mcp-hero p { color: #d3dfeb; max-width: 50ch; }
+.mcp-hero .button-primary { background: #f8ca53; border-color: #f8ca53; color: #081a32; }
+.mcp-hero .button-primary:hover { background: #ffdc84; }
+.mcp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; align-items: center; }
+.mcp-hero :focus-visible { outline-color: white; }
+.mcp-console {
+  min-width: 0;
+  overflow: hidden;
+  background: #f8fafc;
+  color: #081a32;
+  border: 1px solid #d3dce7;
+  border-radius: 20px;
+  box-shadow: 0 20px 48px #081a3229;
+}
+.mcp-console-head { padding: 17px 21px; color: #fffdfb; background: #102a45; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mcp-console-head p { font-size: 13px; margin: 0; color: #d3dfeb; text-align: right; }
+.mcp-console-body { padding: clamp(15px, 3vw, 23px); }
+.mcp-console label { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 700; }
+.mcp-endpoint { display: flex; align-items: center; gap: 8px; }
+.mcp-endpoint input { flex: 1 1 auto; min-width: 0; border: 1px solid #bbcadd; border-radius: 8px; padding: 10px; color: #142e4a; background: white; font: 13px/1.5 ui-monospace, monospace; }
+.mcp-endpoint button { flex: none; border: 1px solid #102a45; background: #102a45; color: white; padding: 9px 13px; border-radius: 8px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.mcp-endpoint .button, .mcp-console button:focus-visible, .mcp-console input:focus-visible { outline-color: #102a45; }
+.mcp-copy-status { color: #4c5c71 !important; margin: 7px 0 0 !important; font-size: 13px; }
+.mcp-copy-status:empty { display: none; }
+.mcp-console dl { margin: 16px 0 0; }
+.mcp-console dl div { padding: 10px 0; border-top: 1px solid #dce4ee; }
+.mcp-console dt { color: #781235; font-size: 14px; font-weight: 700; overflow-wrap: anywhere; }
+.mcp-console dd { color: #48566a; font-size: 14px; margin: 3px 0 0; }
+.mcp-console dd:last-child { margin-bottom: 0; }
+.mcp-teaser-panel .mcp-console-body p { margin: 0; color: #48566a; }
+.mcp-teaser-panel .mcp-console-body strong { display: block; margin-bottom: 7px; font-size: 18px; }
+.mcp-area { padding-block: clamp(42px, 5vw, 75px); }
+.mcp-area .section-heading { margin-bottom: 23px; }
+.mcp-steps { display: grid; padding: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; counter-reset: mcp-step; list-style: none; }
+.mcp-steps li { border: 1px solid #dce4ee; border-radius: 12px; background: white; padding: 19px; counter-increment: mcp-step; }
+.mcp-steps strong { display: block; margin-bottom: 5px; color: #081a32; }
+.mcp-steps strong::before { content: counter(mcp-step) ". "; color: #781235; }
+.mcp-steps p, .mcp-plan p { margin: 0; }
+.mcp-price { background: #eef3f8; }
+.mcp-plan { padding: clamp(20px, 4vw, 34px); background: white; border-radius: 16px; border: 1px solid #d1dce9; }
+.mcp-plan-price { display: block; margin: 12px 0; color: #781235; font-size: clamp(32px, 5vw, 45px); line-height: 1; font-weight: 760; }
+.mcp-plan-price small { color: #4c5c71; font-size: 14px; }
+.mcp-questions details { padding: 13px 0; border-block-start: 1px solid #dce4ee; }
+.mcp-questions summary { font-weight: 720; cursor: pointer; }
+.mcp-questions p { margin: 6px 0 0; }
+.mcp-section-link { scroll-margin-top: 155px; }
+@media(max-width: 760px) {
+  .mcp-split, .mcp-steps { grid-template-columns: 1fr; }
+  .mcp-hero { padding-block: 38px 45px; }
+  .mcp-hero h1 { max-width: 17ch; }
+}

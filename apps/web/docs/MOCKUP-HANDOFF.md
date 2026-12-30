@@ -1,58 +1,75 @@
-# SAMPAN.ai website mockup handoff
+# SAMPAN.ai website handoff — AI Agent Connect
 
-**Review baseline:** 21 December 2026, W-S30. SAMPAN.ai is the enterprise AI website of VX Real Limited. The Corporate AI Ambassador leads the site with the tagline “Your Brand. Your Knowledge. Your Voice.”
+- **Review date** 30 December 2026
+- **Status** Bilingual static mockup and production implementation handoff
+- **Previous approved website mockup** [PR #4 merge, 8318b2b](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web)
+- **Live reference** [SAMPAN.ai homepage](https://www.sampan.ai/)
 
-The [HTML mockup directory](../mockup/README.md) and [downloadable ZIP](../SAMPAN-Website-Mockup.zip?raw=true) contain the current review. The shared header and footer appear on each page. The AnswerTrace and Ambassador pages use the body designs of their respective live products, with navigation to the live tools. The body examples use the English content displayed by the live products with either language of the SAMPAN.ai shell. GitHub's Next.js source on the base branch represents an earlier revision.
+[Download the full offline ZIP](../SAMPAN-Website-Mockup.zip?raw=true) · [Preview file map](../mockup/README.md) · [Gemini implementation prompt](GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
 
-## Current site structure
+## What changed on the website
 
-| Order | Homepage section | Review requirement |
+**AI Agent Connect replaces Video Studio as the third standalone service.** It gives compatible AI agents a defined way to look up approved merchant information and send customers to a booking or checkout page. Direct submission is a separate integration with the merchant’s approved booking or order API, after the customer confirms. Avatar Content Studio remains part of the Corporate AI Ambassador offering.
+
+On 30 December the public homepage still displayed Video Studio in its main navbar, a video feature between the Ambassador walkthrough and service catalogue, and AI Video & Content Automation in the catalogue and footer. The latest preview is the target for those changes.
+
+### Shared navigation and service map
+
+| Order | Customer-facing service | English preview | Traditional Chinese preview |
+| --- | --- | --- | --- |
+| 1 | Corporate AI Ambassador / 企業 AI 大使 | [Ambassador](../mockup/en-ambassador.html) | [企業 AI 大使](../mockup/zh-hant-ambassador.html) |
+| 2 | SEO / GEO / AEO | [SEO / GEO / AEO](../mockup/en-seo-geo.html) | [SEO / GEO / AEO](../mockup/zh-hant-seo-geo.html) |
+| 3 | AI Agent Connect / AI 代理連接 | [AI Agent Connect](../mockup/en-merchant-mcp.html) | [AI 代理連接](../mockup/zh-hant-merchant-mcp.html) |
+| 4 | Enterprise AI Transformation / 企業 AI 轉型 | [Enterprise AI Transformation](../mockup/en-ai-agent-onboarding.html) | [企業 AI 轉型](../mockup/zh-hant-ai-agent-onboarding.html) |
+
+- The shared header and footer use AI Agent Connect in the former Video Studio position. The navbar uses the shorter label AI Transformation in English. All Solutions links to the four-card homepage section. Book a demo links to the enquiry flow. VX Real remains credited in the footer.
+- English is the default offline entry. The language control switches to the equivalent Traditional Chinese page. The Ambassador mockup embeds its own language switch and product navigation for Overview, Demo, Pricing and FAQ.
+- The scope is four standalone services. The retired Knowledge Hub and Commerce & Messaging are absent from the main service catalogue and navigation. Approved company information remains an Ambassador capability.
+- The previous English and Traditional Chinese Video Studio files are removed from the current static preview. The production team must inspect actual legacy URLs and bookmarks before deciding their redirect or retirement treatment. The old mockup’s application routes are historical references, and the offline filenames are review filenames.
+
+### Homepage in display order
+
+| Section | Previous four-service mockup | Latest preview |
 | --- | --- | --- |
-| 1 | Corporate AI Ambassador | Sophie portrait, flagship message, Book a demo and Explore all four solutions |
-| 2 | From a visitor question to staff handover | Illustrative enquiry, approved sample source and staff escalation |
-| 3 | AI Video Studio | Corporate AI Ambassador as a presenter, with storyboard preview available on the detail page |
-| 4 | Four enterprise AI solutions | Midnight-blue section, two columns on wide screens and one on small screens. Each card links to one service page. |
-| 5 | Keep your team in charge of data, content and deployment | Approval, deployment and data-handling considerations for a pilot |
-| 6 | Frequently asked questions | 15 expandable buyer FAQs |
-| 7 | Book a demo | Closing enquiry action leading to the contact page and a prefilled email draft |
+| 1. Corporate AI Ambassador | Ambassador-led opening with Sophie | Keeps Sophie, the approved brand tagline, demo CTA and four-service jump link. Adds a short Hong Kong enterprise AI introduction and simplifies the approved-information and staff-handover message. |
+| 2. From a visitor question to staff handover | Training enquiry plus capabilities about knowledge, speech, connected actions and video Q&A | Keeps the simulated training enquiry. Four short features explain approved answers, the brand's voice, staff handover and reuse of the same avatar for videos, reels and posts. The Content Studio option stays in this Ambassador context. |
+| 3. AI Agent Connect | AI Video Studio feature and storyboard teaser | Replaces the whole module. Introduces the hosted MCP connection, existing booking and checkout handoff, and the requirement for a supported API before direct transactions. Includes an illustrative restaurant booking with a same-language service link. Retains the homepage section anchor `#platform`. |
+| 4. Four enterprise AI solutions | Third card was AI Video & Content Automation | Third card is AI Agent Connect. The other three cards explain website customer service, search and AI visibility, and internal workflow automation. The dark section, two-column desktop grid and individual service destinations give all four services a clear entry point. |
+| 5. Data, content and deployment | Separate governance and technical deployment card groups | Consolidates into approved information, brand and customer approvals, and deployment with staff oversight. Keeps the link to Security & Governance. |
+| 6. FAQ | Included a standalone Mplifier/Video Studio question and older video positioning | Keeps 15 bilingual disclosures. Explains AI Agent Connect, the API boundary, Ambassador text and speech support, and reuse of the same avatar for content. Retains SEO/AEO, internal workflow, developer, privacy and rollout questions. |
+| 7. Book a demo | Closing CTA focused on putting an Ambassador on a website | Opens the enquiry discussion to all four services. The contact page adds a clearly named AI Agent Connect pilot option. |
 
-Use the same order in English and Traditional Chinese. The local review opens in English and the language switch opens Traditional Chinese. The navigation links to Corporate AI Ambassador, SEO / GEO / AEO, Video Studio and AI Transformation. **All Solutions** jumps to the homepage catalogue. **Book a demo** is the primary action. The standalone Knowledge Hub and Commerce & Messaging offerings have been retired from the catalogue and navigation. Approved company knowledge, FAQs and staff handover remain Ambassador functions.
+The homepage HTML title, metadata description and social metadata now describe SAMPAN.ai across its four current services. The offline copy carries review indexing rules.
 
-## Service pages and editorial priorities
+### AI Agent Connect page
 
-| Order | Solution | English | Traditional Chinese | Current local mockup |
-| --- | --- | --- | --- | --- |
-| 1 | Corporate AI Ambassador | `/ambassador` | `/zh-hant/ambassador` | Branded AI Ambassador body with portrait, voice and synthesis steps, prerecorded English and Cantonese examples, and a live demo link |
-| 2 | SEO / GEO / AEO | `/seo-geo` | `/zh-hant/seo-geo` | AnswerTrace body with the research walkthrough, SEO and GEO / AEO pillars, and a link to the live tools |
-| 3 | AI Video & Content Automation | `/video-studio` | `/zh-hant/video-studio` | Storyboard prototype and examples for Mplifier Content Lens and Story Desk |
-| 4 | Enterprise AI Transformation | `/ai-agent-onboarding` | `/zh-hant/ai-agent-onboarding` | Service overview with workflow scoping, human approval and a purchase-approval simulation |
+1. **Hero:** The benefit is bookings and orders through compatible AI agents. The opening explains that SAMPAN would host a Model Context Protocol (MCP) connection for approved merchant data. A supported merchant API is required to check availability and submit a booking or order after customer confirmation.
+2. **Platform references:** The opening names ChatGPT custom MCP, Dots access, Meta Muse Custom Connectors and xAI’s Grok API as planned tests. The separate compatibility section was removed. These names indicate evaluation targets, with account and tool access to be verified in the pilot.
+3. **Connection example:** The mockup shows a copyable sample URL and three illustrative tools. `get_business_info` provides details such as address and hours. `list_services` provides approved menu, services and prices. `get_booking_link` hands the customer off to the merchant’s page. The copy control has a selection fallback if clipboard access fails.
+4. **Booking and order flow:** Check availability or prepare the request, show the details and charges, obtain the customer’s approval, then submit to the merchant system and return its actual status and reference when available. The depicted flow is a conditional API capability.
+5. **Single pricing card:** The proposed merchant pilot is **HK$799 per month for one location**. It covers setup, a hosted MCP connection, approved merchant information and a link to the existing booking or checkout page. The opening CTA also displays HK$799 and jumps to pricing. The earlier HK$299 price and separate custom-scope direct-booking card are retired. No public price is shown for direct transaction integration.
+6. **Enquiry and FAQ:** The CTA opens an email draft for the pilot. The FAQ explains where customers complete a booking or purchase, who handles payment, what needs to change on the merchant site and why the example endpoint is illustrative.
 
-### Next content task 1 — Mplifier
+The merchant booking/ordering system is the source of availability, pricing, transaction state and references when an API is connected. Where payment is needed, the merchant handles it through its checkout. The preview illustrates a service proposal with sample data. It provides no merchant backend, live MCP endpoint, write tools, payment processing or compatibility certification.
 
-Expand the existing Video Studio page as **AI Video & Content Generation**. Lead with Mplifier and give each workflow one approved example. **Content Lens** starts with a rights-cleared recording and shows the source moment, timecode and resulting clip plan. **Story Desk** starts with an audience or campaign brief and shows the resulting hook, script and storyboard. The Corporate AI Ambassador can appear as an optional presenter. Use **Discuss a video pilot** for the enquiry. Clearly label sample output and capabilities awaiting validation, including automated rendering and avatar integration.
+### Supporting pages and visual changes
 
-### Next content task 2 — VX Real
+- **All Solutions:** The old video card and an internal video-led example now point to AI Agent Connect and explain approved information, linked checkout and potential API submission.
+- **Contact:** The merchant pilot option uses the AI Agent Connect name and asks for the current location, booking or checkout links and booking or ordering system. The rest of the enquiry journey remains available. The static enquiry button prepares an email draft.
+- **Corporate AI Ambassador:** The preview carries the separately approved Ambassador revision, with Sophie’s example, a multilingual hero, product FAQ and the Corporate AI Ambassador (HK$499), Avatar Content Studio (HK$1,299), Live Streaming (HK$2,499) and Enterprise (contact) cards. The Video Studio replacement did not remove the Ambassador's Content Studio option or turn the Ambassador page into a merchant MCP page. [Separate Ambassador pricing handoff](https://github.com/aibuddygame/sampan-geo/pull/6)
+- **SEO / GEO / AEO:** The AnswerTrace body, search walkthrough and existing AEO tools link remain. Changes in this handoff are shared navigation and typography. The landing-page preview contains no replacement for the live tools.
+- **Enterprise AI Transformation:** Keeps its overview, integrations and staff-approval content. The homepage card now describes the outcome in plain language and points to the retained service route. The ontology and purchase-approval preview remain separate supporting content.
+- **Typography:** The shared `mockup/assets/typography.css` sets the font stack, a responsive type scale, intro and reading text, navigation and button text. The three main heading levels use 36–60 px, 28–42 px and 19–22 px. Body text is typically 16 px, lead text 18 px, and main navigation 13 px. The stylesheet has a Traditional Chinese font stack. Product-specific colours, pricing figures and compact interface labels retain their roles. The new intro in the dark solutions section uses a light text colour for contrast.
 
-Expand the current AI Agent Onboarding page under the customer-facing title **Enterprise AI Transformation**. Use VX Real’s business transformation scope to explain workflow assessment, document or data processing and integration with existing systems. Show one end-to-end purchase-approval example, including process owner, input documents, decision rules, human approval and how a pilot would measure cycle time or rework. Link the example to the standalone simulation at `/ontology-workflow`. Use **Discuss your workflow** for the enquiry. [VX Real solutions](https://vxreal.com/solutions)
+## From preview to production
 
-Keep the existing service URLs and their bilingual counterparts during these content updates. The Mplifier and VX Real pages are the next editorial work. The Ambassador and AnswerTrace pages are ready for copy review in the local mockup.
+Use the production team's active source tree and shared components. Apply the mockup as a reference for layout, copy, hierarchy and states. Confirm the live routing framework, language defaults, shared navigational configuration and current contact destinations before editing. Reuse the live GEO tools, Ambassador demo and content, approved assets, and deployment configuration. Replace old marketing references in shared navigation, the catalogue, metadata, and contact options across both languages.
 
-## Preview, implementation and review
+The expected deliverable from the Gemini prompt is a reviewable production-source patch and QA notes. Hosting, DNS, production release and merchant integration require separate implementation and validation. [Gemini implementation prompt](GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
 
-- **Offline review.** Extract the full four-solution ZIP. Open `index.html` for English, `zh-hant.html` for Traditional Chinese or `mobile.html` for narrow-screen review. Keep the HTML and assets together. Page links and FAQ disclosures work in the offline copy.
-- **Interactive review.** With the current mockup source, run `npm ci` and `npm run dev` under `apps/web/`, then open `http://127.0.0.1:30101/`. The Next.js, React and Tailwind mockup uses sample data for the visitor text demo, admin FAQ approval and rollback, ontology workflow and storyboard builder. Preview state resets on reload. The separate SEO/GEO application remains in `web/`.
-- **Verified at W-S27.** Eight web tests passed. The Next.js build passed on retry after an advisory appeared. The export contains 26 bilingual route pages and two review entry points. Export checks covered internal links, the four-card order in both languages and removal of the two retired offerings. Browser review confirmed the seven-section English homepage and 15 FAQs.
-- **Before hosting.** Review the dependency advisory, verify product demo URLs after migration and confirm the English and Traditional Chinese copy, responsive layout, accessibility, labels and enquiry destinations. Treat voice, rendering, live connector actions and production controls as separate pilot work. Review tenant isolation, credentials, consent, approval and data retention before connecting customer data.
-- **Content review.** Supply approved copy and assets in both languages. Confirm claim, source and permission before adding customer examples. Keep the seven homepage sections and four service destinations consistent across navigation and content.
+## Verification
 
-## Reference documents
-
-| Topic | Reference |
-| --- | --- |
-| Original product brief, audience and conversion goals | [Product brief](01-PRODUCT-BRIEF.md) |
-| Original IA, copy, style and interaction specs | [Site IA and copy](02-SITE-IA-AND-COPY.md), [Design specification](03-MOCKUP-DESIGN-SPEC.md) |
-| Admin portal, visitor demo and knowledge approval | [Admin and demo design](04-ADMIN-AND-DEMO.md) |
-| Engineering boundaries, build plan and acceptance | [Implementation plan](05-IMPLEMENTATION-PLAN.md), [Original Codex brief](06-CODEX-PROMPT.md) |
-| Earlier scope, decisions and project setup | [Decisions and launch gates](07-DECISIONS.md), [Project handoff](08-CHATGPT-PROJECT-HANDOFF.md), [Source map](SOURCE-MAP.md) |
-| Repository layout, local run instructions and implementation history | [Website README](../README.md), [Mockup progress](../PROGRESS.md), [Roadmap](../../../docs/03-MVP-ROADMAP.md), [Decision log](../../../docs/07-DECISION-LOG.md) |
-| Original website specification review | [GitHub PR #3](https://github.com/aibuddygame/sampan-geo/pull/3) |
+- The preview has 28 HTML files, a matching offline ZIP and English default. It includes the same four destinations in the homepages, with bilingual service links and 15 homepage FAQs per language.
+- The homepage and four service types were checked in the browser at 390 px and 1280 px. The corresponding heading, lead and nav sizes matched without horizontal overflow on those pages.
+- The pricing card and hero CTA both use HK$799 in both languages. The static files preserve the single-price layout and the planned platform references in the hero paragraph.
+- The ZIP and its unpacked preview were compared byte for byte for all common HTML and asset files. Internal links and asset paths were checked. The production app build and merchant transactions are outside this mockup validation.

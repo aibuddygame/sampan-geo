@@ -74,3 +74,11 @@ From a clean checkout, `npm ci` and all five `npm test` checks passed. `npm run 
 ## W-S08 — Downloadable review bundle · 27 November 2026
 
 Added the offline ZIP to the GitHub website folder and linked it from the README. Verified the archive integrity, both entry headings, all 18 localized snapshots, and the relative paths used by the bundled pages and assets.
+
+## 30 December 2026 — AI Agent Connect website handoff
+
+Replaced the public-facing Video Studio slot in the static preview with AI Agent Connect. Updated the bilingual homepage and shared service labels, added a merchant MCP marketing page and a single HK$799/month pilot card, and applied a shared responsive typography scale. The website source and current SEO/GEO prototype are unchanged.
+
+Validated all 28 static HTML files, the four localized service links, the example and pricing text, and the corresponding ZIP bytes. Browser verification at 390 px and 1280 px covered the homepage and four main service pages. See the [change list and production handoff](docs/MOCKUP-HANDOFF.md).
+
+Next: integrate the copy and layout into the active production source using the [Gemini prompt](docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md), verify the legacy route handling and test the existing product workflows on staging.
