@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="透過託管的 MCP 連接，讓 AI 代理查詢您核准的餐單、服務及價格。接駁相容的預約或訂單 API 後，AI 代理可在顧客確認後提交預約或訂單。">
+  <title>AI 代理連接 | SAMPAN.ai</title>
+  <link rel="stylesheet" href="assets/31e3daa9986f70fc.css"><link rel="icon" href="assets/icon.svg?b75a254d2f410461" type="image/svg+xml" sizes="any"/><link rel="stylesheet" href="assets/offline.css"><link rel="stylesheet" href="assets/merchant-mcp.css">
+<link rel="stylesheet" href="assets/typography.css"></head>
+<body class="offline-preview">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" aria-label="SAMPAN.ai" href="zh-hant.html"><svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="9" fill="currentColor"></rect><path d="M7 19.8h18l-4.8 4.4h-8.6L7 19.8Zm8.6-12.6v11h-7.5l7.5-11Zm1.8 3.2 6 7.8h-6v-7.8Z" fill="white"></path></svg><span>SAMPAN<span class="brand-dot">.ai</span></span></a><nav class="primary-nav" aria-label="主導覽" id="primary-navigation" data-open="false"><a class="nav-flagship" href="zh-hant-ambassador.html">企業 AI 大使</a><a href="zh-hant-seo-geo.html">SEO / GEO / AEO</a><a aria-current="page" href="zh-hant-merchant-mcp.html">AI 代理連接</a><a href="zh-hant-ai-agent-onboarding.html">企業 AI 轉型</a><a href="zh-hant.html#solutions">全部方案</a></nav><div class="header-actions"><a class="language-link" hrefLang="en" aria-label="切換至英文" href="en-merchant-mcp.html"><svg aria-hidden="true" class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"></path></svg><span lang="en">EN</span></a><a class="button button-primary" href="zh-hant-contact.html">預約示範<svg aria-hidden="true" class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg></a><button disabled type="button" class="mobile-menu" aria-controls="primary-navigation" aria-expanded="false" aria-label="開啟選單"><svg aria-hidden="true" class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div></div></header>
+  <main id="main">
+    <section class="mcp-hero">
+      <div class="shell mcp-split">
+        <div>
+          <p class="eyebrow">AI 代理連接</p>
+          <h1>讓 AI 代理<span>接收預約及訂單。</span></h1>
+          <p>透過 SAMPAN 託管的 MCP 連接，讓 AI 代理查詢您核准的餐單、服務及價格。接駁相容的預約或訂單 API 後，AI 代理可查詢供應情況，並在顧客確認後提交預約或訂單。試點計劃測試 ChatGPT 的自訂 MCP、Dots 的連接方式、Meta Muse 自訂連接器及 xAI 的 Grok API。</p>
+          <div class="mcp-actions"><a class="button button-primary" href="#pricing">查看 HK$799 試點方案</a></div>
+        </div>
+        <div class="mcp-console" id="connection">
+          <div class="mcp-console-head"><strong>託管 MCP 連接</strong><p>試點示例</p></div>
+          <div class="mcp-console-body">
+            <label for="mcp-example-url">MCP 網址示例</label>
+            <div class="mcp-endpoint">
+              <input type="url" id="mcp-example-url" value="https://mcp.sampan.ai/merchants/demo-bistro/mcp" readonly spellcheck="false">
+              <button type="button" id="mcp-copy" data-copied="已複製示例網址。" data-selected="已選取示例網址，可直接複製。">複製示例</button>
+            </div>
+            <p class="mcp-copy-status" id="mcp-copy-status" role="status"></p>
+            <dl>
+              <div><dt><code>get_business_info</code></dt><dd>查詢營業時間、地址及聯絡資料。</dd></div>
+              <div><dt><code>list_services</code></dt><dd>查詢已核准的餐單、服務和價格。</dd></div>
+              <div><dt><code>get_booking_link</code></dt><dd>引導顧客到您的預約或結帳頁面。</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="shell mcp-area" aria-labelledby="direct-booking">
+      <div class="section-heading">
+        <h2 id="direct-booking">如何直接預約及下單</h2>
+        <p>SAMPAN 透過託管的 MCP（模型上下文協議）連接提供指定操作。相容的 AI 代理可呼叫這些操作，由已接駁的預約或訂單系統處理交易。</p>
+      </div>
+      <ol class="mcp-steps">
+        <li><strong>查詢供應情況</strong><p>AI 代理根據您系統的最新資料查詢時段，或整理訂單內容。</p></li>
+        <li><strong>請顧客確認</strong><p>AI 代理列明預約或訂單內容及相關費用，請顧客確認。</p></li>
+        <li><strong>提交並回傳編號</strong><p>顧客確認後，AI 代理透過已接駁的 API 提交要求，並告知顧客系統回傳的狀態及參考編號（如有）。</p></li>
+      </ol>
+    </section>
+    <section class="mcp-area mcp-price mcp-section-link" id="pricing" aria-labelledby="pricing-title">
+      <div class="shell mcp-split">
+        <div class="section-heading">
+          <h2 id="pricing-title">由一家門店開始</h2>
+          <p>適用於香港餐廳、零售商及服務供應商。</p>
+        </div>
+        <div class="mcp-plan">
+          <h3>連結導流</h3>
+          <strong class="mcp-plan-price">HK$799 <small>／月</small></strong>
+          <p>單一門店擬議試點收費。包括設定及託管 MCP 連接、提供已核准的商戶資料，以及沿用現有的預約或結帳連結。</p>
+          <div class="mcp-actions"><a class="button button-primary" href="mailto:barry.lau@vxreal.com?subject=AI%20Agent%20Connect%20pilot">查詢試點方案</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="shell mcp-area mcp-questions">
+      <div class="section-heading"><h2>常見問題</h2></div>
+      <details><summary>顧客在哪裏完成預約或購買？</summary><p>試點期間，顧客在您現有的預約或結帳頁面完成操作。接駁 API 後，AI 代理可代顧客提交已確認的要求。</p></details>
+      <details><summary>如何付款？</summary><p>如需付款，顧客會使用您的結帳頁面。試點連接只提供結帳連結。</p></details>
+      <details><summary>需要更改網站嗎？</summary><p>初期可沿用您核准的商戶資料及現有連結。直接交易則需要獲授權接駁相容的預約或訂單 API。</p></details>
+      <details><summary>示例 MCP 網址可實際連接嗎？</summary><p>可複製的網址只用於展示設定方式。商戶完成試點設定後會獲得專屬連接。</p></details>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><div class="footer-brand"><a class="brand" aria-label="SAMPAN.ai" href="zh-hant.html"><svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="9" fill="currentColor"></rect><path d="M7 19.8h18l-4.8 4.4h-8.6L7 19.8Zm8.6-12.6v11h-7.5l7.5-11Zm1.8 3.2 6 7.8h-6v-7.8Z" fill="white"></path></svg><span>SAMPAN<span class="brand-dot">.ai</span></span></a><a href="mailto:barry.lau@vxreal.com">電郵 SAMPAN.ai</a></div><nav aria-label="頁尾方案"><h2>企業 AI 方案</h2><a href="zh-hant-ambassador.html">企業 AI 大使</a><a href="zh-hant-seo-geo.html">SEO / GEO / AEO</a><a href="zh-hant-merchant-mcp.html">AI 代理連接</a><a href="zh-hant-ai-agent-onboarding.html">企業 AI 轉型</a></nav><nav aria-label="頁尾資源"><h2>資源及聯絡</h2><a href="zh-hant-demo.html">代言人示範</a><a href="zh-hant-admin.html">客戶管理平台</a><a href="zh-hant-use-cases.html">應用場景</a><a href="zh-hant-security-governance.html">安全與治理</a><a href="zh-hant-about.html">關於我們</a><a href="zh-hant-contact.html">聯絡我們</a></nav></div><div class="shell footer-credit"><a href="https://vxreal.com/"><span>Powered by</span><img alt="VX Real" loading="lazy" width="101" height="24" decoding="async" data-nimg="1" style="color:transparent" src="assets/vxreal-logo.png"/></a></div></footer>
+  <script src="assets/merchant-mcp.js" defer></script>
+</body>
+</html>

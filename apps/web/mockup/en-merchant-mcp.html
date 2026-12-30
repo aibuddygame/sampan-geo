@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Give AI agents access to your approved menu, services and prices through a hosted MCP connection. With a supported booking or ordering API, agents can submit a request after the customer confirms.">
+  <title>AI Agent Connect | SAMPAN.ai</title>
+  <link rel="stylesheet" href="assets/31e3daa9986f70fc.css"><link rel="icon" href="assets/icon.svg?b75a254d2f410461" type="image/svg+xml" sizes="any"/><link rel="stylesheet" href="assets/offline.css"><link rel="stylesheet" href="assets/merchant-mcp.css">
+<link rel="stylesheet" href="assets/typography.css"></head>
+<body class="offline-preview">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" aria-label="SAMPAN.ai" href="en.html"><svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="9" fill="currentColor"></rect><path d="M7 19.8h18l-4.8 4.4h-8.6L7 19.8Zm8.6-12.6v11h-7.5l7.5-11Zm1.8 3.2 6 7.8h-6v-7.8Z" fill="white"></path></svg><span>SAMPAN<span class="brand-dot">.ai</span></span></a><nav class="primary-nav" aria-label="Main navigation" id="primary-navigation" data-open="false"><a class="nav-flagship" href="en-ambassador.html">Corporate AI Ambassador</a><a href="en-seo-geo.html">SEO / GEO / AEO</a><a aria-current="page" href="en-merchant-mcp.html">AI Agent Connect</a><a href="en-ai-agent-onboarding.html">AI Transformation</a><a href="en.html#solutions">All Solutions</a></nav><div class="header-actions"><a class="language-link" hrefLang="zh-Hant-HK" aria-label="Switch to Traditional Chinese" href="zh-hant-merchant-mcp.html"><svg aria-hidden="true" class="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"></path></svg><span lang="zh-Hant-HK">繁中</span></a><a class="button button-primary" href="en-contact.html">Book a demo<svg aria-hidden="true" class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"></path></svg></a><button disabled type="button" class="mobile-menu" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu"><svg aria-hidden="true" class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div></div></header>
+  <main id="main">
+    <section class="mcp-hero">
+      <div class="shell mcp-split">
+        <div>
+          <p class="eyebrow">AI Agent Connect</p>
+          <h1>Let AI agents <span>take bookings and orders.</span></h1>
+          <p>Give AI agents access to your approved menu, services and prices through a SAMPAN-hosted MCP connection. With a supported booking or ordering API, agents can check availability and submit requests after the customer confirms. We plan to test ChatGPT’s custom MCP, Dots access, Meta Muse Custom Connectors and xAI’s Grok API.</p>
+          <div class="mcp-actions"><a class="button button-primary" href="#pricing">See the HK$799 pilot</a></div>
+        </div>
+        <div class="mcp-console" id="connection">
+          <div class="mcp-console-head"><strong>Hosted MCP connection</strong><p>Pilot example</p></div>
+          <div class="mcp-console-body">
+            <label for="mcp-example-url">Example MCP URL</label>
+            <div class="mcp-endpoint">
+              <input type="url" id="mcp-example-url" value="https://mcp.sampan.ai/merchants/demo-bistro/mcp" readonly spellcheck="false">
+              <button type="button" id="mcp-copy" data-copied="Example URL copied." data-selected="Example URL selected. Use your copy shortcut.">Copy example</button>
+            </div>
+            <p class="mcp-copy-status" id="mcp-copy-status" role="status"></p>
+            <dl>
+              <div><dt><code>get_business_info</code></dt><dd>Read opening hours, address and contact details.</dd></div>
+              <div><dt><code>list_services</code></dt><dd>Read your approved menu, services and prices.</dd></div>
+              <div><dt><code>get_booking_link</code></dt><dd>Send the customer to your booking or checkout page.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="shell mcp-area" aria-labelledby="direct-booking">
+      <div class="section-heading">
+        <h2 id="direct-booking">How direct bookings and orders work</h2>
+        <p>SAMPAN exposes specific tools through a hosted Model Context Protocol (MCP) connection. A compatible AI agent calls those tools, and your connected booking or ordering system handles the transaction.</p>
+      </div>
+      <ol class="mcp-steps">
+        <li><strong>Check availability</strong><p>The agent requests an available time or prepares an order using current information from your system.</p></li>
+        <li><strong>Confirm with the customer</strong><p>The agent shows the booking or order details, including any price or charges, and asks the customer to approve.</p></li>
+        <li><strong>Submit and return a reference</strong><p>After approval, the agent submits the request through your connected API and reports the status and any reference returned by your system.</p></li>
+      </ol>
+    </section>
+    <section class="mcp-area mcp-price mcp-section-link" id="pricing" aria-labelledby="pricing-title">
+      <div class="shell mcp-split">
+        <div class="section-heading">
+          <h2 id="pricing-title">Start with one location</h2>
+          <p>For Hong Kong restaurants, retailers and service providers.</p>
+        </div>
+        <div class="mcp-plan">
+          <h3>Link handoff</h3>
+          <strong class="mcp-plan-price">HK$799 <small>/ month</small></strong>
+          <p>Proposed pilot for one location. Includes setup, a hosted MCP connection, approved business details and your existing booking or checkout link.</p>
+          <div class="mcp-actions"><a class="button button-primary" href="mailto:barry.lau@vxreal.com?subject=AI%20Agent%20Connect%20pilot">Enquire about the pilot</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="shell mcp-area mcp-questions">
+      <div class="section-heading"><h2>Common questions</h2></div>
+      <details><summary>Where does the customer complete a booking or purchase?</summary><p>In the pilot, customers complete it on your existing booking or checkout page. With an API integration, the agent can submit the confirmed request on their behalf.</p></details>
+      <details><summary>How does payment work?</summary><p>Where payment is required, the customer uses your checkout. The pilot connection just shares the link.</p></details>
+      <details><summary>Do we need to change our website?</summary><p>You can start with approved business details and your existing links. Direct transactions require approved access to a supported booking or ordering API.</p></details>
+      <details><summary>Is the example MCP URL live?</summary><p>The copyable URL illustrates the setup. A pilot merchant receives a dedicated connection after onboarding.</p></details>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><div class="footer-brand"><a class="brand" aria-label="SAMPAN.ai" href="en.html"><svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="9" fill="currentColor"></rect><path d="M7 19.8h18l-4.8 4.4h-8.6L7 19.8Zm8.6-12.6v11h-7.5l7.5-11Zm1.8 3.2 6 7.8h-6v-7.8Z" fill="white"></path></svg><span>SAMPAN<span class="brand-dot">.ai</span></span></a><a href="mailto:barry.lau@vxreal.com">Email SAMPAN.ai</a></div><nav aria-label="Footer solutions"><h2>Enterprise AI solutions</h2><a href="en-ambassador.html">Corporate AI Ambassador</a><a href="en-seo-geo.html">SEO / GEO / AEO</a><a href="en-merchant-mcp.html">AI Agent Connect</a><a href="en-ai-agent-onboarding.html">Enterprise AI Transformation</a></nav><nav aria-label="Footer resources"><h2>Resources and contact</h2><a href="en-demo.html">Ambassador demo</a><a href="en-admin.html">Admin portal</a><a href="en-use-cases.html">Use Cases</a><a href="en-security-governance.html">Security &amp; Governance</a><a href="en-about.html">About</a><a href="en-contact.html">Contact</a></nav></div><div class="shell footer-credit"><a href="https://vxreal.com/"><span>Powered by</span><img alt="VX Real" loading="lazy" width="101" height="24" decoding="async" data-nimg="1" style="color:transparent" src="assets/vxreal-logo.png"/></a></div></footer>
+  <script src="assets/merchant-mcp.js" defer></script>
+</body>
+</html>

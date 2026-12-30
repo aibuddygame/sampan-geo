@@ -1,0 +1,130 @@
+:root {
+  --type-family: Inter, "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --type-page-title: clamp(2.25rem, 1.45rem + 2.9vw, 3.75rem);
+  --type-section-title: clamp(1.75rem, 1.4rem + 1.45vw, 2.625rem);
+  --type-card-title: clamp(1.1875rem, 1.1rem + .35vw, 1.375rem);
+  --type-lead: 1.125rem;
+  --type-body: 1rem;
+  --type-control: .875rem;
+  --type-small: .8125rem;
+}
+
+html[lang^="zh"] {
+  --type-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Helvetica Neue", Arial, sans-serif;
+}
+
+html[lang] body,
+.live-product,
+.hero-copy .eyebrow {
+  font-family: var(--type-family);
+}
+
+main {
+  font-size: var(--type-body);
+  line-height: 1.6;
+}
+
+.hero-copy h1,
+html[lang^="zh"] .hero-copy h1,
+.page-intro h1,
+.live-product h1,
+.mcp-hero h1,
+.ambassador-preview main h1 {
+  font-size: var(--type-page-title);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.section-heading h2,
+.home-solutions .section-heading h2,
+.about-card h2,
+.contact-panel h2,
+.buyer-end h2,
+.buyer-status-grid h2,
+.ontology-workflow h2,
+.final-cta h2,
+.live-product h2,
+.ambassador-preview main h2 {
+  font-size: var(--type-section-title);
+  line-height: 1.2;
+}
+
+.feature-card h3,
+.solution-card h3,
+.home-solutions .solution-card h3,
+.steps-grid h3,
+.agent-capability-list h3,
+.service-stage h3,
+.service-knowledge h3,
+.deployment-heading h3,
+.mcp-plan h3,
+.live-product h3,
+.ambassador-preview main h3 {
+  font-size: var(--type-card-title);
+  line-height: 1.3;
+}
+
+.mcp-plan h3 { font-weight: 730; }
+.home-solutions .section-heading p {
+  margin-inline: auto;
+  color: #d3dfeb;
+}
+
+.hero-description,
+.page-intro p,
+.live-answer-hero > div:first-child > p,
+.mcp-hero > div > div:first-child > p:not(.eyebrow),
+.ambassador-preview main .lead {
+  font-size: var(--type-lead);
+  line-height: 1.55;
+}
+
+.section-heading p,
+.feature-card p,
+.solution-card p,
+.steps-grid p,
+.agent-capability-list p,
+.agent-transcript dd,
+.enterprise-faq details p,
+.live-answer-hooks p,
+.ambassador-preview main .feature-grid article p,
+.ambassador-preview main .plan p:not(.price),
+.ambassador-preview main .plan ul {
+  font-size: var(--type-body);
+  line-height: 1.6;
+}
+
+.enterprise-faq summary,
+.mcp-questions summary,
+.ambassador-preview main summary {
+  font-size: var(--type-body);
+  line-height: 1.45;
+}
+
+.primary-nav,
+.ambassador-preview .top nav,
+.site-header .language-link,
+.ambassador-preview .top .language,
+.site-footer nav,
+.footer-brand,
+.ambassador-preview footer {
+  font-size: var(--type-small);
+}
+
+.button,
+.header-actions .button,
+.text-link,
+.live-action,
+.ambassador-preview .top .book,
+.ambassador-preview main .btn {
+  font-size: var(--type-control);
+}
+
+html[lang^="zh"] main :is(h1, h2, h3) {
+  letter-spacing: normal;
+}
+
+html[lang^="zh"] main .hero-copy h1 {
+  line-height: 1.22;
+  white-space: normal;
+}
