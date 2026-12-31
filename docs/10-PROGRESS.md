@@ -392,3 +392,7 @@ Packaged the reviewed website build in `apps/web/SAMPAN-Website-Mockup.zip` and 
 ## 30 December 2026 — AI Agent Connect mockup and implementation handoff
 
 Published the latest static review on a GitHub review branch, including the four-service homepage, AI Agent Connect pages, shared typography, detailed changes and Gemini implementation prompt. Local checks covered links, assets, language, price consistency and archive integrity. The production frontend and merchant integrations are pending. [Website handoff](../apps/web/docs/MOCKUP-HANDOFF.md)
+
+## 31 December 2026 — Final bilingual homepage review
+
+Prepared the final homepage prototype and a current production comparison. Production already displays AI Agent Connect and the HK$799 pilot, while the new homepage journey, knowledge workflow and inline contact form are in the mockup revision. [Comparison and Gemini prompt](../apps/web/docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)

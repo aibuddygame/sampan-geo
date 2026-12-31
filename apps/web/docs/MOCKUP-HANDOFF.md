@@ -1,17 +1,17 @@
 # SAMPAN.ai website handoff — AI Agent Connect
 
-- **Review date** 30 December 2026
+- **Review date** 31 December 2026
 - **Status** Bilingual static mockup and production implementation handoff
 - **Previous approved website mockup** [PR #4 merge, 8318b2b](https://github.com/aibuddygame/sampan-geo/tree/8318b2b7df30769976de9da6c4e8281fe8a2ec1a/apps/web)
 - **Live reference** [SAMPAN.ai homepage](https://www.sampan.ai/)
 
-[Download the full offline ZIP](../SAMPAN-Website-Mockup.zip?raw=true) · [Preview file map](../mockup/README.md) · [Gemini implementation prompt](GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
+[Download the full offline ZIP](../SAMPAN-Website-Mockup.zip?raw=true) · [Standalone homepage](../SAMPAN-Homepage-Mockup.html?raw=true) · [Live comparison](SAMPAN-HOMEPAGE-LIVE-COMPARISON.md) · [Gemini implementation prompt](GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
 
 ## What changed on the website
 
 **AI Agent Connect replaces Video Studio as the third standalone service.** It gives compatible AI agents a defined way to look up approved merchant information and send customers to a booking or checkout page. Direct submission is a separate integration with the merchant’s approved booking or order API, after the customer confirms. Avatar Content Studio remains part of the Corporate AI Ambassador offering.
 
-On 30 December the public homepage still displayed Video Studio in its main navbar, a video feature between the Ambassador walkthrough and service catalogue, and AI Video & Content Automation in the catalogue and footer. The latest preview is the target for those changes.
+On 31 December the deployed site already had AI Agent Connect in the current slot and showed HK$799 per month on its service page. This revision focuses on the homepage journey, technical section, inline contact form and final copy. See the [live comparison](SAMPAN-HOMEPAGE-LIVE-COMPARISON.md) for the current production baseline.
 
 ### Shared navigation and service map
 
@@ -22,22 +22,23 @@ On 30 December the public homepage still displayed Video Studio in its main navb
 | 3 | AI Agent Connect / AI 代理連接 | [AI Agent Connect](../mockup/en-merchant-mcp.html) | [AI 代理連接](../mockup/zh-hant-merchant-mcp.html) |
 | 4 | Enterprise AI Transformation / 企業 AI 轉型 | [Enterprise AI Transformation](../mockup/en-ai-agent-onboarding.html) | [企業 AI 轉型](../mockup/zh-hant-ai-agent-onboarding.html) |
 
-- The shared header and footer use AI Agent Connect in the former Video Studio position. The navbar uses the shorter label AI Transformation in English. All Solutions links to the four-card homepage section. Book a demo links to the enquiry flow. VX Real remains credited in the footer.
+- The shared header and footer use AI Agent Connect in the former Video Studio position. The navbar uses the shorter label AI Transformation in English. All Solutions links to the four-card homepage section. The homepage Book a demo buttons link to the inline contact form. VX Real remains credited in the footer.
 - English is the default offline entry. The language control switches to the equivalent Traditional Chinese page. The Ambassador mockup embeds its own language switch and product navigation for Overview, Demo, Pricing and FAQ.
 - The scope is four standalone services. The retired Knowledge Hub and Commerce & Messaging are absent from the main service catalogue and navigation. Approved company information remains an Ambassador capability.
 - The previous English and Traditional Chinese Video Studio files are removed from the current static preview. The production team must inspect actual legacy URLs and bookmarks before deciding their redirect or retirement treatment. The old mockup’s application routes are historical references, and the offline filenames are review filenames.
 
 ### Homepage in display order
 
-| Section | Previous four-service mockup | Latest preview |
-| --- | --- | --- |
-| 1. Corporate AI Ambassador | Ambassador-led opening with Sophie | Keeps Sophie, the approved brand tagline, demo CTA and four-service jump link. Adds a short Hong Kong enterprise AI introduction and simplifies the approved-information and staff-handover message. |
-| 2. From a visitor question to staff handover | Training enquiry plus capabilities about knowledge, speech, connected actions and video Q&A | Keeps the simulated training enquiry. Four short features explain approved answers, the brand's voice, staff handover and reuse of the same avatar for videos, reels and posts. The Content Studio option stays in this Ambassador context. |
-| 3. AI Agent Connect | AI Video Studio feature and storyboard teaser | Replaces the whole module. Introduces the hosted MCP connection, existing booking and checkout handoff, and the requirement for a supported API before direct transactions. Includes an illustrative restaurant booking with a same-language service link. Retains the homepage section anchor `#platform`. |
-| 4. Four enterprise AI solutions | Third card was AI Video & Content Automation | Third card is AI Agent Connect. The other three cards explain website customer service, search and AI visibility, and internal workflow automation. The dark section, two-column desktop grid and individual service destinations give all four services a clear entry point. |
-| 5. Data, content and deployment | Separate governance and technical deployment card groups | Consolidates into approved information, brand and customer approvals, and deployment with staff oversight. Keeps the link to Security & Governance. |
-| 6. FAQ | Included a standalone Mplifier/Video Studio question and older video positioning | Keeps 15 bilingual disclosures. Explains AI Agent Connect, the API boundary, Ambassador text and speech support, and reuse of the same avatar for content. Retains SEO/AEO, internal workflow, developer, privacy and rollout questions. |
-| 7. Book a demo | Closing CTA focused on putting an Ambassador on a website | Opens the enquiry discussion to all four services. The contact page adds a clearly named AI Agent Connect pilot option. |
+| Section | Final homepage |
+| --- | --- |
+| 1. Corporate AI Ambassador | Sophie, the brand tagline, the enterprise AI introduction and demo and catalogue shortcuts. |
+| 2. Customer journey | Illustrates discovery, a choice between AI Agent Connect and asking the website Ambassador, then follow-up and staff approval. It replaces the training enquiry walkthrough and incorporates booking without a separate homepage feature. |
+| 3. Four enterprise AI solutions | The four retained services, with updated business outcomes and same-language links. |
+| 4. Governance, technical planning and contact | One approved knowledge base supports public search, approved retrieval and scoped system actions. Four steps explain source collection, approval, application and testing. The inline form follows this workflow. |
+| 5. FAQ | Fifteen questions per locale, including Agent Connect and Avatar Content Studio copy. |
+| 6. Book a demo | A general enquiry CTA for all four services, leading to the inline form. |
+
+The homepage form requires name and email, with company, phone and message optional. **Contact us** / **聯絡我們** opens a prefilled email draft in the mockup. Production should inspect the existing contact dialog handler and keep its approved delivery workflow. The sample pilot scorecard was removed from the final design.
 
 The homepage HTML title, metadata description and social metadata now describe SAMPAN.ai across its four current services. The offline copy carries review indexing rules.
 

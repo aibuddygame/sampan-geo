@@ -1,0 +1,147 @@
+.customer-journey {
+  border-block: 1px solid var(--line);
+  background: linear-gradient(155deg, var(--surface), var(--wash));
+}
+
+.journey-flow {
+  display: grid;
+  gap: 26px;
+  max-width: 1020px;
+  margin-inline: auto;
+}
+
+.journey-stage,
+.journey-branch {
+  background: var(--surface);
+  border: 1px solid var(--warm-border);
+  border-radius: 16px;
+  padding: clamp(18px, 3vw, 27px);
+}
+
+.journey-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.55fr);
+  gap: 14px 26px;
+  align-items: center;
+}
+
+.journey-stage--discover { background: var(--gold-wash); }
+.journey-stage--staff { background: var(--blue-wash); border-color: #d2dfea; }
+.journey-stage--discover::after,
+.journey-stage--staff::before {
+  position: absolute;
+  left: 50%;
+  height: 14px;
+  border-inline-start: 1px solid #ac8393;
+  content: "";
+}
+.journey-stage--discover::after { top: 100%; }
+.journey-stage--staff::before { bottom: 100%; }
+.journey-flow .eyebrow { margin-bottom: 5px; }
+.journey-flow h3 { margin: 0; }
+.journey-flow p, .knowledge-steps p, .pilot-measures dd { margin: 0; color: var(--muted); }
+
+.journey-choices {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.journey-choices::before,
+.journey-choices::after {
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  height: 13px;
+  border-inline: 1px solid #ac8393;
+  content: "";
+}
+
+.journey-choices::before { bottom: 100%; border-top: 1px solid #ac8393; }
+.journey-choices::after { top: 100%; border-bottom: 1px solid #ac8393; }
+
+.journey-stage .text-link,
+.journey-branch .text-link { margin-top: 8px; }
+.journey-branch { display: grid; grid-template-rows: auto auto 1fr auto; gap: 5px; }
+.journey-branch p { margin-top: 3px; }
+
+.knowledge-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: knowledge-stage;
+}
+
+.knowledge-steps li {
+  counter-increment: knowledge-stage;
+  display: grid;
+  align-content: start;
+  gap: 9px;
+  padding: clamp(16px, 2.2vw, 22px);
+  border: 1px solid #d2dfea;
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.knowledge-steps li::before {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--gold-wash);
+  color: var(--accent-dark);
+  font-weight: 750;
+  content: counter(knowledge-stage);
+}
+
+.knowledge-controls {
+  margin-top: 16px;
+  padding: clamp(17px, 3vw, 25px);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: #e4edf5;
+}
+
+.knowledge-controls p { margin: 7px 0 10px; max-width: 85ch; }
+
+.home-contact {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(18px, 4vw, 44px);
+  align-items: start;
+  margin-top: clamp(30px, 5vw, 53px);
+  padding: clamp(18px, 4vw, 36px);
+  border: 1px solid #d2dfea;
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.home-contact .section-heading { margin-bottom: 0; }
+.home-contact-form { display: grid; gap: 14px; min-width: 0; }
+.home-contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.home-contact-form label { display: grid; gap: 5px; font-size: .875rem; font-weight: 690; }
+.home-contact-form textarea { min-height: 95px; resize: vertical; }
+.home-contact-form .button { justify-self: start; }
+.home-contact-help, .home-contact-status { color: var(--muted); font-size: .875rem; }
+.home-contact-status:empty { display: none; }
+
+@media (max-width: 900px) {
+  .knowledge-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 670px) {
+  .journey-stage, .journey-choices, .home-contact { grid-template-columns: minmax(0, 1fr); }
+  .journey-choices::before, .journey-choices::after,
+  .journey-stage--discover::after, .journey-stage--staff::before { display: none; }
+  .journey-flow { gap: 14px; }
+}
+
+@media (max-width: 420px) {
+  .knowledge-steps, .home-contact-fields { grid-template-columns: minmax(0, 1fr); }
+}
