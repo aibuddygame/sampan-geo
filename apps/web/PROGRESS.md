@@ -88,3 +88,7 @@ Next: integrate the copy and layout into the active production source using the 
 Updated the bilingual offline homepage with the four-service customer journey, the knowledge-base workflow and an inline Contact Us form. Removed the separate homepage booking block and illustrative scorecard, and retained the AI Agent Connect service view. Added a single-file homepage, refreshed the ZIP and documented the current live comparison and Gemini implementation prompt.
 
 Verified the four journey links, homepage section order, localization, form fields, email-draft encoding and archive contents. Production implementation and lead delivery are pending. [Live comparison](docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
+
+## 31 December 2026 — Enterprise AI Transformation service view
+
+Expanded the static Transformation page with a services-first hero, four detailed rollout deliverables and the DocMIDE research reference. Verified both locales, the shared navbar, in-page service anchors, the standalone file and archive. The production team can use the [live comparison](docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md) and [Gemini prompt](docs/GEMINI-ENTERPRISE-AI-TRANSFORMATION-PRODUCTION-PROMPT.md) to implement and test the service view on staging.

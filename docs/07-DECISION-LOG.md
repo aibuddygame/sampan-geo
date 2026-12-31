@@ -156,3 +156,7 @@ Use AI Agent Connect as the third standalone website service in place of Video S
 ## 31 December 2026 — Homepage story and enquiry presentation
 
 Use one branching customer journey to explain the four services, followed by the approved knowledge workflow and an inline contact form. Remove the separate homepage AI Agent Connect feature and the sample pilot figures. The single-file concept uses an email draft. The implementation prompt directs the production team to verify and reuse its approved contact transport. [Live comparison](../apps/web/docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
+
+## 31 December 2026 — Enterprise AI Transformation service position
+
+Present the four capability areas in the hero, then explain rollout deliverables and the DocMIDE research. Use SAMPAN.ai-only branding on the Transformation page and reuse the shared service navigation and approved enquiry flow. [Transformation comparison](../apps/web/docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md)

@@ -396,3 +396,7 @@ Published the latest static review on a GitHub review branch, including the four
 ## 31 December 2026 — Final bilingual homepage review
 
 Prepared the final homepage prototype and a current production comparison. Production already displays AI Agent Connect and the HK$799 pilot, while the new homepage journey, knowledge workflow and inline contact form are in the mockup revision. [Comparison and Gemini prompt](../apps/web/docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
+
+## 31 December 2026 — Enterprise AI Transformation mockup
+
+Prepared the new linked and standalone bilingual Transformation view. Compared it with the currently deployed onboarding view in both languages and confirmed the existing enquiry dialog. Documented the differences and production implementation prompt. [Transformation handoff](../apps/web/docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md)

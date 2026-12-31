@@ -15,3 +15,7 @@ Download [SAMPAN-Website-Mockup.zip](../SAMPAN-Website-Mockup.zip?raw=true), ext
 English is the default for this offline review. The AI Agent Connect example URL is illustrative. The single HK$799/month pilot covers one location and links to the merchant's booking or checkout. Direct transactions require a separate approved API integration.
 
 [Live comparison](../docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md) · [Website handoff](../docs/MOCKUP-HANDOFF.md) · [Gemini production prompt](../docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
+
+## Enterprise AI Transformation handoff
+
+[Standalone Transformation page](../SAMPAN-Enterprise-AI-Transformation-Mockup.html?raw=true) · [Live service comparison](../docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md) · [Gemini implementation prompt](../docs/GEMINI-ENTERPRISE-AI-TRANSFORMATION-PRODUCTION-PROMPT.md)

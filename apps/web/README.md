@@ -10,6 +10,12 @@ The homepage now uses a shared customer journey, a knowledge-base workflow and a
 - [Detailed comparison with the current live homepage](docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
 - [Gemini implementation prompt for the production team](docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
 
+### Enterprise AI Transformation
+
+- [Standalone Transformation HTML](SAMPAN-Enterprise-AI-Transformation-Mockup.html?raw=true)
+- [Detailed comparison with the deployed service view](docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md)
+- [Gemini prompt for the Transformation page](docs/GEMINI-ENTERPRISE-AI-TRANSFORMATION-PRODUCTION-PROMPT.md)
+
 The following React instructions, exporter and route table describe the earlier interactive source retained on this branch. Use the linked static files as the current design and copy reference.
 
 ## Run the interactive mockup locally
