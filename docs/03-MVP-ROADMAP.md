@@ -132,3 +132,9 @@ User authorized `apps/web/` in the existing repository. Added a standalone stati
 
 - [x] 30 December 2026 — Prepare the [bilingual AI Agent Connect website handoff](../apps/web/docs/MOCKUP-HANDOFF.md) with the approved HK$799/month pilot preview.
 - [ ] Apply the marketing update to the active production source and review it on staging. Merchant MCP integration and API-backed transactions are separate implementation work.
+
+- [x] 31 December 2026 — Package the final homepage journey and Contact Us form in the [production handoff](../apps/web/docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md).
+- [ ] Integrate the inline homepage contact form with the active production enquiry flow and verify it on staging.
+
+- [x] 31 December 2026 — Package the bilingual Enterprise AI Transformation view and [production handoff](../apps/web/docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md).
+- [ ] Implement the expanded service view in production source and validate it on staging.

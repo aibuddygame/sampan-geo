@@ -82,3 +82,13 @@ Replaced the public-facing Video Studio slot in the static preview with AI Agent
 Validated all 28 static HTML files, the four localized service links, the example and pricing text, and the corresponding ZIP bytes. Browser verification at 390 px and 1280 px covered the homepage and four main service pages. See the [change list and production handoff](docs/MOCKUP-HANDOFF.md).
 
 Next: integrate the copy and layout into the active production source using the [Gemini prompt](docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md), verify the legacy route handling and test the existing product workflows on staging.
+
+## 31 December 2026 — Final homepage journey and contact form
+
+Updated the bilingual offline homepage with the four-service customer journey, the knowledge-base workflow and an inline Contact Us form. Removed the separate homepage booking block and illustrative scorecard, and retained the AI Agent Connect service view. Added a single-file homepage, refreshed the ZIP and documented the current live comparison and Gemini implementation prompt.
+
+Verified the four journey links, homepage section order, localization, form fields, email-draft encoding and archive contents. Production implementation and lead delivery are pending. [Live comparison](docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
+
+## 31 December 2026 — Enterprise AI Transformation service view
+
+Expanded the static Transformation page with a services-first hero, four detailed rollout deliverables and the DocMIDE research reference. Verified both locales, the shared navbar, in-page service anchors, the standalone file and archive. The production team can use the [live comparison](docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md) and [Gemini prompt](docs/GEMINI-ENTERPRISE-AI-TRANSFORMATION-PRODUCTION-PROMPT.md) to implement and test the service view on staging.

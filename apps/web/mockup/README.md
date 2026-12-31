@@ -1,6 +1,6 @@
 # Latest SAMPAN.ai static website preview
 
-Download [SAMPAN-Website-Mockup.zip](../SAMPAN-Website-Mockup.zip?raw=true), extract the entire archive and open `index.html` in a browser. Keep the HTML and `assets/` together. For a localhost preview from the repository, run `python3 -m http.server 38518 --bind 127.0.0.1 --directory apps/web/mockup` and open [the homepage](http://127.0.0.1:38518/).
+Download [SAMPAN-Website-Mockup.zip](../SAMPAN-Website-Mockup.zip?raw=true), extract the entire archive and open `index.html` in a browser. Keep the HTML and `assets/` together. The [standalone homepage](../SAMPAN-Homepage-Mockup.html?raw=true) opens as a single bilingual file with embedded assets. For a localhost preview from the repository, run `python3 -m http.server 38518 --bind 127.0.0.1 --directory apps/web/mockup` and open [the homepage](http://127.0.0.1:38518/).
 
 | Page | English | Traditional Chinese |
 | --- | --- | --- |
@@ -14,4 +14,8 @@ Download [SAMPAN-Website-Mockup.zip](../SAMPAN-Website-Mockup.zip?raw=true), ext
 
 English is the default for this offline review. The AI Agent Connect example URL is illustrative. The single HK$799/month pilot covers one location and links to the merchant's booking or checkout. Direct transactions require a separate approved API integration.
 
-[Detailed change list](../docs/MOCKUP-HANDOFF.md) · [Gemini production prompt](../docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
+[Live comparison](../docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md) · [Website handoff](../docs/MOCKUP-HANDOFF.md) · [Gemini production prompt](../docs/GEMINI-AI-AGENT-CONNECT-PRODUCTION-PROMPT.md)
+
+## Enterprise AI Transformation handoff
+
+[Standalone Transformation page](../SAMPAN-Enterprise-AI-Transformation-Mockup.html?raw=true) · [Live service comparison](../docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md) · [Gemini implementation prompt](../docs/GEMINI-ENTERPRISE-AI-TRANSFORMATION-PRODUCTION-PROMPT.md)

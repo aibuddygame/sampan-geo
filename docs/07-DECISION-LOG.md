@@ -152,3 +152,11 @@ Use “Corporate AI Ambassador” and “企業 AI 大使” across the mockup. 
 ## 30 December 2026 — AI Agent Connect public website positioning
 
 Use AI Agent Connect as the third standalone website service in place of Video Studio. Keep Avatar Content Studio within Corporate AI Ambassador. The marketing mockup uses an English default with Traditional Chinese support and shows a single HK$799/month pilot for one location. API-backed merchant transactions are scoped separately. [Website handoff](../apps/web/docs/MOCKUP-HANDOFF.md)
+
+## 31 December 2026 — Homepage story and enquiry presentation
+
+Use one branching customer journey to explain the four services, followed by the approved knowledge workflow and an inline contact form. Remove the separate homepage AI Agent Connect feature and the sample pilot figures. The single-file concept uses an email draft. The implementation prompt directs the production team to verify and reuse its approved contact transport. [Live comparison](../apps/web/docs/SAMPAN-HOMEPAGE-LIVE-COMPARISON.md)
+
+## 31 December 2026 — Enterprise AI Transformation service position
+
+Present the four capability areas in the hero, then explain rollout deliverables and the DocMIDE research. Use SAMPAN.ai-only branding on the Transformation page and reuse the shared service navigation and approved enquiry flow. [Transformation comparison](../apps/web/docs/SAMPAN-ENTERPRISE-AI-TRANSFORMATION-LIVE-COMPARISON.md)
